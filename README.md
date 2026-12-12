@@ -54,6 +54,7 @@ After a login screen, it lets the user look up **step-by-step first aid instruct
 1. Install **JDK 17 or newer** and **NetBeans**.
 2. In NetBeans choose **File → Open Project** and select this project folder.
 3. Click **Run** (or press F6).
+4. Log in with the demo account: **username `admin`, password `1234`**.
 
 The `lib/` folder already contains the SQLite driver (`sqlite-jdbc-3.50.3.0.jar`), so no extra download is needed. Run the app from the project root so the relative paths (`resources/firstaid.db`, `images/`, `medical_record.txt`, `family_contacts.txt`) are found. The two `.txt` files in the repository contain **sample data only**.
 
